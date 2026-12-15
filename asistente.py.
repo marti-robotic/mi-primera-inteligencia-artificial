@@ -11,8 +11,9 @@ pregunta = input("¿En qué puedo ayudarte? ")
 if "hola" in pregunta.lower():
     print("¡Hola! ¿Cómo estás?")
 elif "nombre" in pregunta.lower():
-    print("Me llamo MartiBot.")
+    print("Me llamo MooBot.")
 elif "inteligencia artificial" in pregunta.lower():
     print("¡La inteligencia artificial es fascinante!")
 else:
     print("Todavía estoy aprendiendo. ¡Pronto sabré más!")
+
