@@ -1,0 +1,18 @@
+
+print("¡Hola! Soy MooBot 🤖")
+print("Tu primer asistente virtual.")
+
+nombre = input("¿Cómo te llamás? ")
+
+print("¡Mucho gusto,", nombre, "!")
+
+pregunta = input("¿En qué puedo ayudarte? ")
+
+if "hola" in pregunta.lower():
+    print("¡Hola! ¿Cómo estás?")
+elif "nombre" in pregunta.lower():
+    print("Me llamo MartiBot.")
+elif "inteligencia artificial" in pregunta.lower():
+    print("¡La inteligencia artificial es fascinante!")
+else:
+    print("Todavía estoy aprendiendo. ¡Pronto sabré más!")
